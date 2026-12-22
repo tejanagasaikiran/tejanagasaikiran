@@ -1,4 +1,4 @@
-# Teja Naga Sai Kiran Yerrapothu
+# Teja
 
 Data Centre Engineer based in the UK, with experience across hyperscale data centre operations, network deployment, decommissioning, facilities awareness and automation.
 
